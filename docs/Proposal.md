@@ -14,9 +14,9 @@ We all have a family of origin inherited by birth, adoption or law; or, need a c
 
 FamilyDAO allows you to create or use a blockchain secured just for you and your family.<!-- Using FamilyDAO, you create your own dedicated, distributed and secure blockchain just for you and your family, stored only on your physical or virtual computers and devices.-->
 
-FamilyDAO may help provide new opportunities for families learning how to resolve or overcome internal conflict, offering a method for family members to establish healthy boundaries while staying connected to continue cooperating on important family matters using blockchain as a trusted intermediary tool.
-
 When your family grows in size and spreads out geographically, your FamilyDAO inherently becomes more secure.
+
+FamilyDAO may help provide new opportunities for families learning how to resolve or overcome internal conflict, offering a method for family members to establish healthy boundaries while staying connected to continue cooperating on important family matters using blockchain as a trusted intermediary tool.
 
 FamilyDAO offers your family tools to:
 
