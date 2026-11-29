@@ -5,7 +5,7 @@ Please refer to the following available planning documents:
 
 * [Proposal](./docs/Proposal.md)
 * [Deployment Diagram](./docs/DeploymentDiagram.md)
-* Building a Prototype Using [NAOms](https://www.naoms.dev/)
+* Developing a Prototype Using [NAOms](https://www.naoms.dev/)
   * [Architecture Overview](./docs/pdfs/ArchitectureOverview.pdf)
   * [Supporting Marriages](./docs/pdfs/SupportingMarriages.pdf)
   * [Notes](./docs/pdfs/NAOmsNotes.pdf)
