@@ -14,7 +14,7 @@ We all have a family of origin inherited by birth, adoption or law; or, need a c
 
 FamilyDAO may help provide new opportunities for families learning how to resolve or overcome internal conflict, offering a method for family members to establish healthy boundaries while staying connected to continue cooperating on important family matters using blockchain as a trusted intermediary tool.
 
-Your FamilyDAO inherently becomes more secure when your family grows in size and spreads out geographically.
+When your family grows in size and spreads out geographically, your FamilyDAO inherently becomes more secure.
 
 FamilyDAO offers your family tools to:
 
