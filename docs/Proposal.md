@@ -192,6 +192,7 @@ Remento. A Keepsake Book That Lets You Hear Their Voice Forever. Retrieved Augus
 Royal Bank of Canada Wealth Management. (2026). When Should I Consider a Family Office? Retrieved July 7, 2026, from [https://www.rbcwealthmanagement.com/en-ca/insights/when-should-i-consider-a-family-office](https://www.rbcwealthmanagement.com/en-ca/insights/when-should-i-consider-a-family-office)
 
 Seinfeld, J. (2024). Just Don't Lose Your Humor. Retrieved November 29, 2026, from [https://www.youtube.com/watch?v=76QV2SrSqgo](https://www.youtube.com/watch?v=76QV2SrSqgo)
+<!-- See 8:30 for comments on AI -->
 
 Storyworth. (2026). Help Them See Their Life in a Whole New Light. Retrieved August 10, 2026, from [https://welcome.storyworth.com/](https://welcome.storyworth.com/)
 
