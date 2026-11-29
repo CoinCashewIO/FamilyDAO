@@ -12,15 +12,15 @@ Relevant to **AI and Relationships**, FamilyDAO offers a permissionless, sociall
 
 We all have a family of origin inherited by birth, adoption or law; or, need a chosen family intentionally gathered through love, trust and mutual respect. We live in a time where more than ever family members may be separated—by geography, emotions, politics, natural disasters or war.
 
-FamilyDAO allows you to create or use a blockchain secured just for you and your family.<!-- Using FamilyDAO, you create your own dedicated, distributed and secure blockchain just for you and your family, stored only on your physical or virtual computers and devices.-->
-
-FamilyDAO offers tools to maintain the sovereignty of your family by:
+FamilyDAO allows you to create or use a blockchain secured just for you and your family, offering tools to maintain the sovereignty of your family by:
 
 * Preserving identity and knowledge
 * Organizing collective affairs
 * Managing collectively held or generational resources
 * Negotiating relationships with external institutions, and
 * Enduring nightmare scenarios
+
+<!-- Using FamilyDAO, you create your own dedicated, distributed and secure blockchain just for you and your family, stored only on your physical or virtual computers and devices.-->
 
 FamilyDAO may help provide new opportunities for families learning how to resolve or overcome internal conflict, offering a method for family members to establish healthy boundaries while staying connected to continue cooperating on important family matters using blockchain as a trusted intermediary tool.
 
