@@ -160,6 +160,8 @@ Economist, The. (2019). In Much of Africa the Family Is Bank, Business and Welfa
 
 Filenymous. (2026). Instant Share With Confidence, No Account, No Cloud. Retrieved November 21, 2026, from [https://filenymous.eu/app/](https://filenymous.eu/app/)
 
+GenoPro. (2020). GenoPro 2020: The Best Genealogy Software for Drawing Family Trees and Genograms. Retrieved November 28, 2026, from [https://genopro.com/](https://genopro.com/)
+
 hAppRadar. (2026). Filenymous. Retrieved November 21, 2026, from [https://happradar.com/projects/filenymous](https://happradar.com/projects/filenymous)
 
 Holochain. (2018). An End-to-end Open Source P2P App Framework. Retrieved November 21, 2026, from [https://www.holochain.org/](https://www.holochain.org/)
