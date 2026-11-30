@@ -5,9 +5,12 @@ Please refer to the following available planning documents:
 
 * [Proposal](./docs/Proposal.md)
 * [Deployment Diagram](./docs/DeploymentDiagram.md)
-* Developing a Prototype Using [NAOms](https://www.naoms.dev/)
+* Developing a Functional Prototype Using [NAOms](https://www.naoms.dev/)
   * [Architecture Overview](./docs/pdfs/ArchitectureOverview.pdf)
   * [Supporting Marriages](./docs/pdfs/SupportingMarriages.pdf)
   * [Notes](./docs/pdfs/NAOmsNotes.pdf)
+* Cardano Midnight Implementation
+  * Technical Specification (Pending funding)
+  * Architecture Diagram (Pending funding)
 
 <p align="center"><sup>A</sup>&nbsp;&nbsp;<a href="https://www.sensorica.co/ventures/familydao"><img src="https://github.com/CoinCashewIO/FamilyDAO/blob/c69c01303a278975ae56e0b775fbb32f41582b89/docs/images/SensoricaLogo.png"></a>&nbsp;&nbsp;<sup>Venture</sup></p>
