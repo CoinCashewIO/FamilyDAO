@@ -5,13 +5,15 @@ Please refer to the following available planning documents:
 
 * [Proposal](./docs/Proposal.md)
 * [Deployment Diagram](./docs/DeploymentDiagram.md)
-* Developing a Functional Prototype Using [NAOms](https://www.naoms.dev/)
+
+Developing a Functional Prototype Using [NAOms](https://www.naoms.dev/):
   1. [Architecture Overview](./docs/pdfs/ArchitectureOverview.pdf)
   1. [Supporting Marriages](./docs/pdfs/SupportingMarriages.pdf)
   1. [Notes](./docs/pdfs/NAOmsNotes.pdf)
   1. [Partnership Proposal](./docs/pdfs/PartnershipProposal.pdf)
   1. [Response](./docs/pdfs/PartnershipResponse.pdf)
-* [Cardano Midnight](https://midnight.network/) Implementation
+
+[Cardano Midnight](https://midnight.network/) Implementation:
   * Technical Specification (Pending funding)
   * Architecture Diagram (Pending funding)
 
