@@ -9,7 +9,7 @@ Please refer to the following available planning documents:
   * [Architecture Overview](./docs/pdfs/ArchitectureOverview.pdf)
   * [Supporting Marriages](./docs/pdfs/SupportingMarriages.pdf)
   * [Notes](./docs/pdfs/NAOmsNotes.pdf)
-* Cardano Midnight Implementation
+* [Cardano Midnight](https://midnight.network/) Implementation
   * Technical Specification (Pending funding)
   * Architecture Diagram (Pending funding)
 
