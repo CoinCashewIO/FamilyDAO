@@ -10,7 +10,7 @@ The Web3 industry seeks mass adoption for blockchain technologies. However, curr
 
 Most blockchain projects exclude children, the elderly and people who are not technical. <!--Relevant to **AI and Relationships**, -->FamilyDAO offers a permissionless, socially useful, positive-sum and easy-to-use product for the lay person to begin understanding, learning and experiencing first hand the empowering benefits, possibilities and advantages that the discovery of blockchain technologies offers everyone.
 
-We all have a family of origin inherited by birth, adoption or law; or, need a chosen family intentionally gathered through love, trust and mutual respect. We live in a time where more than ever family members may be separated—by geography, emotions, politics, natural disasters or war.
+We all have a family of origin inherited by birth, adoption or law; or, need a chosen family intentionally gathered through love, trust and mutual respect. We live in a time when more than ever family members may be separated—by geography, emotions, politics, natural disasters or war.
 
 FamilyDAO allows you to create or use a blockchain secured just for you and your family, offering tools to maintain your sovereignty by:
 
