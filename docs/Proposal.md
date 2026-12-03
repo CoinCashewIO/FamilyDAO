@@ -31,7 +31,7 @@ FamilyDAO may help provide new opportunities for families learning how to resolv
 <!--On your family blockchain-->
 On the blockchain secured just for you and your family, you can create a genogram family tree including relationships spanning any number of generations.<sup><a href="#orgchart">1</a></sup> Only you and family members you designate in your FamilyDAO can add or update records in your family tree to preserve, commemorate and share details related to births, deaths, graduations, marriages, divorces, anniversaries, graduations, driver licensing and other formal events.<sup><a href="#normalizing">2</a></sup> Family members may create wills without the need of a notary public. Smart contracts may help to ensure due process without the court system.
 
-Families may vote privately to make decisions on important family matters—including administration of the FamilyDAO—collectively. You can define rules for weighting and voting roles within your family, as well as rules for creating and assigning rules for weighting and voting roles, as you may choose. Voting may be weighted using a token. Zero-knowledge proofs may be useful for verifying voting results while respecting privacy.
+Families may vote privately to make decisions on important family matters—including administration of the FamilyDAO—collectively. You can define rules for weighting and voting roles within your family, as well as rules for creating and assigning rules for weighting and voting roles, as you may choose. Voting may be weighted using a blockchain token. Zero-knowledge proofs may be useful for verifying voting results while respecting privacy.
 
 FamilyDAO stores immutable data—related to births, deaths and votes, for example—on blockchain.
 
