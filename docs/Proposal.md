@@ -31,7 +31,7 @@ FamilyDAO may help provide new opportunities for families learning how to resolv
 <!--On your family blockchain-->
 On the blockchain secured just for you and your family, you can create a genogram family tree including relationships spanning any number of generations.<sup><a href="#orgchart">1</a></sup> Only you and family members you designate in your FamilyDAO can add or update records in your family tree to preserve, commemorate and share details related to births, deaths, graduations, marriages, divorces, anniversaries, graduations, driver licensing and other formal events.<sup><a href="#normalizing">2</a></sup> Family members may create wills without the need of a notary public. Smart contracts may help to ensure due process without the court system.
 
-Families may vote privately to make decisions on important family matters—including administration of the FamilyDAO—collectively. You can define rules for weighting and voting roles within your family, as well as rules for creating and assigning rules for weighting and voting roles, as you may choose. Zero-knowledge proofs may be useful for verifying voting results while respecting privacy.
+Families may vote privately to make decisions on important family matters—including administration of the FamilyDAO—collectively. You can define rules for weighting and voting roles within your family, as well as rules for creating and assigning rules for weighting and voting roles, as you may choose. Voting may be weighted using a token. Zero-knowledge proofs may be useful for verifying voting results while respecting privacy.
 
 FamilyDAO stores immutable data—related to births, deaths and votes, for example—on blockchain.
 
@@ -45,6 +45,8 @@ You may designate trusted or professional associates to help administer your Fam
 
 FamilyDAO also offers functionality to support and administer income sharing, helping to facilitate transactions related to informal borrowing from relatives and friends that may cover daily needs, housing, school fees or unexpected costs for example.
 <!-- In much of Africa, extended family networks act as a bank, business partner and welfare state combined, where kinship obligations mean income is frequently shared to support relatives with daily needs, housing, or school fees. For example, each family member including extended family may pay $5 into a pool each week, and then under certain conditions people may borrow from the fund. The family may send someone to college using such a mechanism, and then the person pays the fund back over time. So FamilyDAO may track such transactions, saving and lending, within the family. In particular, managing such interactions may become difficult in families having no clear patriarch.  -->
+
+Each family may instantiate multiple blockchain tokens. A token may represent anything. For example, parents may reward children effectively by offering specific praise, fun privileges, one-on-one time or a small token immediately after a helpful behaviour. Blockchain tokens are kept safe and cannot be taken back, helping to build and maintain trust.
 
 FamilyDAO requires internationalization and localization.
 
