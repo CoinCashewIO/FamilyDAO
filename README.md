@@ -19,7 +19,7 @@ Please refer to the following available planning documents:
 * Background
   * [The Nature of Trust](https://keywaycounselling.com/Content/Resources/PDFs/nature_of_trust.pdf)
   * [This Is How To Earn Trust](https://www.youtube.com/shorts/Vaq2jMJe4mU)
-* Functional Specification
+* [Functional Specification]((./docs/pdfs/FunctionalSpecification.pdf))
 
 <!-- [Cardano Midnight](https://midnight.network/) Implementation:
   * Technical Specification
