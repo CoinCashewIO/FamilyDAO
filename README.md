@@ -6,12 +6,20 @@ Please refer to the following available planning documents:
 * [Proposal](./docs/Proposal.md)
 * [Deployment Diagram](./docs/DeploymentDiagram.md)
 
-Developing Using [NAOms](https://www.naoms.dev/):
-  1. [Architecture Overview](./docs/pdfs/ArchitectureOverview.pdf)
-  1. [Supporting Marriages](./docs/pdfs/SupportingMarriages.pdf)
-  1. [Notes](./docs/pdfs/NAOmsNotes.pdf)
-  1. [Partnership Proposal](./docs/pdfs/PartnershipProposal.pdf)
-  1. [Response](./docs/pdfs/PartnershipResponse.pdf)
+## Developing Using [NAOms](https://www.naoms.dev/)
+
+1. [Architecture Overview](./docs/pdfs/ArchitectureOverview.pdf)
+1. [Supporting Marriages](./docs/pdfs/SupportingMarriages.pdf)
+1. [Notes](./docs/pdfs/NAOmsNotes.pdf)
+1. [Partnership Proposal](./docs/pdfs/PartnershipProposal.pdf)
+1. [Response](./docs/pdfs/PartnershipResponse.pdf)
+
+## Building a Prototype: Marble Jar
+
+* Background
+  * [The Nature of Trust](https://keywaycounselling.com/Content/Resources/PDFs/nature_of_trust.pdf)
+  * [This Is How To Earn Trust](https://www.youtube.com/shorts/Vaq2jMJe4mU)
+* Functional Specification
 
 [Cardano Midnight](https://midnight.network/) Implementation:
   * Technical Specification
