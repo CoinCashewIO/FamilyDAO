@@ -113,7 +113,7 @@ How may a decentralized software application helping families around the world s
 
 A **decentralized software application** is a program that runs on a peer-to-peer (P2P) blockchain network rather than on a single centralized server. -->
 
-A preliminary US [Patent Public Search](https://www.uspto.gov/patents/search/patent-public-search) reveals no patented ideas related to a useful method for decentralizing stored genogram data privately and securely using computers, or using a genogram—a directed graph supporting unions—as the foundation for a computer-based security model.
+A preliminary US [Patent Public Search](https://www.uspto.gov/patents/search/patent-public-search) reveals no patented ideas related to a useful method for decentralizing stored genogram data—a directed graph supporting unions—privately and securely using computers, or using genogram data as the foundation for a computer-based security model.
 
 # Proposed Methodology
 
