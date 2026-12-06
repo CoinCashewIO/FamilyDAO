@@ -17,7 +17,7 @@ Please refer to the following available planning documents:
 ## Building a Prototype: Marble Jar
 
 * Background
-  * [The Nature of Trust](https://keywaycounselling.com/Content/Resources/PDFs/nature_of_trust.pdf)
+  * [The Nature of Trust](./docs/pdfs/NatureOfTrust.pdf)
   * [This Is How To Earn Trust](https://www.youtube.com/shorts/Vaq2jMJe4mU)
 * [Functional Specification](./docs/pdfs/FunctionalSpecification.pdf)
 
