@@ -1,6 +1,6 @@
-# Contributing to the Project
+# Contributing to the Venture
 
-To contribute to the FamilyDAO project, use one of the following options.
+To contribute to the FamilyDAO venture, use one of the following options.
 
 In no particular order:
 
@@ -12,7 +12,7 @@ In no particular order:
   - [Dissemination](https://docs.google.com/document/d/1t-hbHqfDEg7JzAq352dfV0rkK5Ndj2mPCMi1AmfRqcE/edit?tab=t.0#heading=h.ucma0brnhu6y)
 
 > [!IMPORTANT]  
-> [Log](https://docs.google.com/forms/d/e/1FAIpQLScRnh3KLLP6tDbuZEe4kqlS1wmBDHzKSTuDCmu1olRRZw93iQ/viewform) your contributions to the FamilyDAO project.
+> [Log](https://docs.google.com/forms/d/e/1FAIpQLScRnh3KLLP6tDbuZEe4kqlS1wmBDHzKSTuDCmu1olRRZw93iQ/viewform) your contributions to the FamilyDAO venture.
 
 <!-- For support or assistance related to the FamilyDAO project, please contact --> 
 <!-- (mailto:doc@coincashew.io?subject=FamilyDAO) -->
