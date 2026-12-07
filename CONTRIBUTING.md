@@ -7,8 +7,9 @@ In no particular order:
 - Contact [CoinCashew.io](https://coincashew.io) or [Sensorica](https://www.sensorica.co/visitor/contact)
 - Create an [Issue](https://github.com/CoinCashewIO/FamilyDAO/issues) or [Pull Request](https://github.com/CoinCashewIO/FamilyDAO/pulls)
 - Edit the following documents:
-  - x
+  - [Deliverables](https://docs.google.com/document/d/1HJ7A_MFTZHJ_QWB0Kr-5qXpmpeTn1zBSUBpS4FxJRAU/edit?tab=t.0)
   - [Building Capacity](https://docs.google.com/document/d/1WfEyhSwEdsNA55punW6Q3GDZuXE274QkeDgDgqczb8Q/edit?tab=t.0#heading=h.ucma0brnhu6y)
+  - 
 
 > [!IMPORTANT]  
 > [Log](https://docs.google.com/forms/d/e/1FAIpQLScRnh3KLLP6tDbuZEe4kqlS1wmBDHzKSTuDCmu1olRRZw93iQ/viewform) your contributions to the FamilyDAO project.
