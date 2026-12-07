@@ -41,7 +41,7 @@ Core functionality also includes an Application Programming Interface (API) to s
 
 # Additional Features
 
-FamilyDAO allows you to associate additional text, images, audio or video recordings with data stored immutably, for example saving traditional recipes for the benefit of family as well as a wider community. FamilyDAO stores mutable data privately and securely off chain.
+FamilyDAO includes a media server allowing you to associate additional text, images, audio or video recordings with data stored immutably, for example saving traditional recipes for the benefit of family as well as a wider community. FamilyDAO stores mutable data privately and securely off chain.
 
 You may designate trusted or professional associates to help administer your FamilyDAO. Together, you can add important supporting documents and records of any nature (legal or medical, for example); maintain a calendar; and, chat or broadcast personal news or information via text, audio and video shared only with family, designated friends and/or trusted professionals.
 
