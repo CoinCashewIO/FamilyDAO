@@ -1,6 +1,16 @@
 # Contributing to the Project
 
-For support or assistance related to the FamilyDAO project, please contact [CoinCashew.io](https://coincashew.io) or [Sensorica](https://www.sensorica.co/).
+To contribute to the FamilyDAO project, use one of the following options. In no particular order:
+
+- Contact [CoinCashew.io](https://coincashew.io) or [Sensorica](https://www.sensorica.co/)
+- Create an Issue or Pull Request
+- Edit the following documents:
+  - 
+
+> [!IMPORTANT]  
+> Track your contributions using 
+
+<!-- For support or assistance related to the FamilyDAO project, please contact --> 
 <!-- (mailto:doc@coincashew.io?subject=FamilyDAO) -->
 
 <!-- The following contributors are gratefully acknowledged:
