@@ -10,7 +10,7 @@ In no particular order:
   - 
 
 > [!IMPORTANT]  
-> Track your contributions using 
+> [Log](https://docs.google.com/forms/d/e/1FAIpQLScRnh3KLLP6tDbuZEe4kqlS1wmBDHzKSTuDCmu1olRRZw93iQ/viewform) your contributions.
 
 <!-- For support or assistance related to the FamilyDAO project, please contact --> 
 <!-- (mailto:doc@coincashew.io?subject=FamilyDAO) -->
