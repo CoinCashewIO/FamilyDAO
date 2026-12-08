@@ -5,6 +5,7 @@
 <p align="center"><b><a href="https://www.smithsfh.com/memorials/timothy-lloyd/5741746/">Tim Lloyd</a></b></p>
 
 Relevant to **AI and Cognition**, embedding artificial intelligence (AI) tools raises vital questions about how judgment, critical thinking and intellectual independence may change. Large Language Models (LLMs) interpolate, and cannot extrapolate. Interpolation is about calculating probabilities, while extrapolation is about envisioning possibilities. As human beings, we think in terms of probabilities when we are afraid. Fear is contagious. LLMs need training on curated datasets, and users need education on how LLMs work.
+<!-- This Pile of Sticks Reveals a Strange Truth About AI https://m.youtube.com/watch?v=1bzWdlIgvh8 -->
 
 Creating online spaces supporting meaningful and healthy social interaction and engagement between people for exercising judgement, critical thinking and intellectual independence becomes more important and more valuable to individuals, groups and society.
 
