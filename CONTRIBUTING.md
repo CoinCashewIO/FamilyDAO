@@ -9,7 +9,7 @@ To join the collaborative, stigmergic (ad)venture, review and edit the following
 
 <div align="center"><p><strong>OR</strong></p></div>
 
-To contribute to the project deliverables, create an [Issue](https://github.com/CoinCashewIO/FamilyDAO/issues) or [Pull Request](https://github.com/CoinCashewIO/FamilyDAO/pulls)
+To contribute to project deliverables, create an [Issue](https://github.com/CoinCashewIO/FamilyDAO/issues) or [Pull Request](https://github.com/CoinCashewIO/FamilyDAO/pulls)
 
 <div align="center"><p><strong>OR</strong></p></div>
 
