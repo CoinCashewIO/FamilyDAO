@@ -186,6 +186,8 @@ Multicultural Family Institute. (2023). Standard Symbols for Genograms. Retrieve
 
 NOĒMA. (2026). We May Be Entering A Second Axial Age. Retrieved July 9, 2026, from [https://www.noemamag.com/we-may-be-entering-a-second-axial-age/](https://www.noemamag.com/we-may-be-entering-a-second-axial-age/)
 
+Pageau, J. (2026). You’ll Stop Using ChatGPT After Listening to This. Retrieved December 7, 2026, from [https://www.youtube.com/watch?app=desktop&v=yZUuKzDQSsI](https://www.youtube.com/watch?app=desktop&v=yZUuKzDQSsI)
+
 <!-- RealFi. (2026). RealFi. Retrieved July 24, 2026, from [https://realfi.co/](https://realfi.co/) -->
 <!-- Consider using [RealFi.co](https://realfi.co/) for FamilyDAO, as a platform for dApps providing a bridge to access Cardano as well as EVM chains via the RealFi SDK. For details on the SDK, see GitHub (not yet available, as of July 24, 2026) -->
 
