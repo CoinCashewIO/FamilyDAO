@@ -1,6 +1,6 @@
 # Contributing to the FamilyDAO Venture
 
-To join the collaborative, [stigmergic](https://en.wikipedia.org/wiki/Stigmergy) (ad)venture, review and edit the following documents:
+To join the collaborative [stigmergic](https://en.wikipedia.org/wiki/Stigmergy) (ad)venture, review and edit the following documents:
 
 - [Overview](https://docs.google.com/document/d/1Utl-NUyoZz4fvFj_nEtVOP9apIR3pZeJVZM0ZH4GMKg/edit?tab=t.0)
 - [Deliverables](https://docs.google.com/document/d/1HJ7A_MFTZHJ_QWB0Kr-5qXpmpeTn1zBSUBpS4FxJRAU/edit?tab=t.0)
