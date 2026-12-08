@@ -11,8 +11,6 @@ To join the collaborative, stigmergic (ad)venture, review and edit the following
 
 To contribute to project deliverables, create a [Issue](https://github.com/CoinCashewIO/FamilyDAO/issues) or [Pull Request](https://github.com/CoinCashewIO/FamilyDAO/pulls) using GitHub.
 
-<div align="center"><p><strong>OR</strong></p></div>
-
 Still unsure? Contact:
 
 - [CoinCashew.io](https://coincashew.io)
