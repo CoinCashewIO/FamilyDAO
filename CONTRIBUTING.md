@@ -13,13 +13,15 @@ To contribute to the project deliverables, create an [Issue](https://github.com/
 
 <div align="center"><p><strong>OR</strong></p></div>
 
-Contact:
+Still unsure? Contact:
 
 - [CoinCashew.io](https://coincashew.io)
 - [Sensorica](https://www.sensorica.co/visitor/contact)
 
+<!--
 > [!IMPORTANT]  
 > [Log](https://docs.google.com/forms/d/e/1FAIpQLScRnh3KLLP6tDbuZEe4kqlS1wmBDHzKSTuDCmu1olRRZw93iQ/viewform) your contributions to the FamilyDAO venture.
+-->
 
 <!-- For support or assistance related to the FamilyDAO project, please contact --> 
 <!-- (mailto:doc@coincashew.io?subject=FamilyDAO) -->
