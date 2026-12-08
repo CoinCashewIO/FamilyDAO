@@ -7,8 +7,8 @@ To join the collaborative, [stigmergic](https://en.wikipedia.org/wiki/Stigmergy)
 - [Building Capacity](https://docs.google.com/document/d/1WfEyhSwEdsNA55punW6Q3GDZuXE274QkeDgDgqczb8Q/edit?tab=t.0#heading=h.ucma0brnhu6y)
 - [Dissemination](https://docs.google.com/document/d/1t-hbHqfDEg7JzAq352dfV0rkK5Ndj2mPCMi1AmfRqcE/edit?tab=t.0#heading=h.ucma0brnhu6y)
 
-> [!IMPORTANT]  
-> Remember to [log](https://docs.google.com/forms/d/e/1FAIpQLScRnh3KLLP6tDbuZEe4kqlS1wmBDHzKSTuDCmu1olRRZw93iQ/viewform) your contributions.
+> [!TIP]  
+> [Log](https://docs.google.com/forms/d/e/1FAIpQLScRnh3KLLP6tDbuZEe4kqlS1wmBDHzKSTuDCmu1olRRZw93iQ/viewform) your contributions.
 
 <div align="center"><p><strong>OR</strong></p></div>
 
