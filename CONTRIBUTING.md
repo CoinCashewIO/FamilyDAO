@@ -9,7 +9,8 @@ To join the collaborative, [stigmergic](https://en.wikipedia.org/wiki/Stigmergy)
 
 To contribute to the project deliverables, create a GitHub [Issue](https://github.com/CoinCashewIO/FamilyDAO/issues) or [Pull Request](https://github.com/CoinCashewIO/FamilyDAO/pulls).
 
-Remember to [log](https://docs.google.com/forms/d/e/1FAIpQLScRnh3KLLP6tDbuZEe4kqlS1wmBDHzKSTuDCmu1olRRZw93iQ/viewform) your contributions.
+> [!NOTE]  
+> Remember to [log](https://docs.google.com/forms/d/e/1FAIpQLScRnh3KLLP6tDbuZEe4kqlS1wmBDHzKSTuDCmu1olRRZw93iQ/viewform) your contributions.
 
 Still unsure? Contact:
 
