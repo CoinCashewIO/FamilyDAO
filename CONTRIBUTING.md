@@ -12,7 +12,7 @@ To contribute to the project deliverables, create a GitHub [Issue](https://githu
 > [!NOTE]  
 > Remember to [log](https://docs.google.com/forms/d/e/1FAIpQLScRnh3KLLP6tDbuZEe4kqlS1wmBDHzKSTuDCmu1olRRZw93iQ/viewform) your contributions.
 
-To talk to a person, contact:
+To talk to a human, contact:
 
 - [CoinCashew.io](https://coincashew.io)
 - [Sensorica](https://www.sensorica.co/visitor/contact)
