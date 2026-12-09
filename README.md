@@ -12,7 +12,7 @@ Please refer to the following available planning documents:
 1. [Supporting Marriages](./docs/pdfs/SupportingMarriages.pdf)
 1. [Notes](./docs/pdfs/NAOmsNotes.pdf)
 1. [Partnership Proposal](./docs/pdfs/PartnershipProposal.pdf)
-1. [Partnership Proposal Response](./docs/pdfs/PartnershipResponse.pdf)
+1. [Response](./docs/pdfs/PartnershipResponse.pdf)
 1. [Partnership Proposal Addendum](./docs/pdfs/PartnershipProposalAddendum.pdf)
 1. [Addendum Response](./docs/pdfs/AddendumResponse.pdf)
 
