@@ -1,6 +1,13 @@
 <!-- # FamilyDAO -->
 <h1><img src="https://github.com/CoinCashewIO/FamilyDAO/blob/e61aee96b235b842f0408e2ef43fbadb97d9efb0/docs/images/FamilyDAOLogo.png" width="42">&nbsp;FamilyDAO</h1>
 
+<p align="center">
+  <code>"Good fences make good neighbors."</code>
+</p>
+<p align="center">
+<code>—Robert Frost (<a href="https://www.poetryfoundation.org/poems/44266/mending-wall">Mending Wall</a>, 1914)</code>
+</p>
+
 Please refer to the following available planning documents:
 
 * [Proposal](./docs/Proposal.md)
