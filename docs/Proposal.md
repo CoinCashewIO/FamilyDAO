@@ -1,5 +1,12 @@
 # Introduction
 
+<p align="center">
+  <code>"Good fences make good neighbors."</code>
+</p>
+<p align="center">
+<code>—Robert Frost (<a href="https://www.poetryfoundation.org/poems/44266/mending-wall">Mending Wall</a>, 1914)</code>
+</p>
+
 <p align="center">The FamilyDAO project is dedicated to:</p>
 
 <p align="center"><b><a href="https://www.smithsfh.com/memorials/timothy-lloyd/5741746/">Tim Lloyd</a></b></p>
@@ -32,13 +39,6 @@ FamilyDAO may help provide new opportunities for families learning how to resolv
 <!-- FamilyDAO is a tool for building trust. -->
 
 # Core Functionality
-
-<p align="center">
-  <code>"Good fences make good neighbors."</code>
-</p>
-<p align="center">
-<code>—Robert Frost (<a href="https://www.poetryfoundation.org/poems/44266/mending-wall">Mending Wall</a>, 1914)</code>
-</p>
 
 <!--On your family blockchain-->
 On the blockchain secured just for you and your family, you can create a genogram family tree including relationships spanning any number of generations.<sup><a href="#orgchart">1</a></sup> Only you and family members you designate in your FamilyDAO can add or update records in your family tree to preserve, commemorate and share details related to births, deaths, graduations, marriages, divorces, anniversaries, graduations, driver licensing and other formal events.<sup><a href="#normalizing">2</a></sup> Family members may create wills without the need of a notary public. Smart contracts may help to ensure due process without the court system.
