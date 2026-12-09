@@ -25,7 +25,7 @@ FamilyDAO allows you to create or use a blockchain secured just for you and your
 
 <!-- Using FamilyDAO, you create your own dedicated, distributed and secure blockchain just for you and your family, stored only on your physical or virtual computers and devices.-->
 
-FamilyDAO uses blockchain to protect your personal data rather than financial data, basing security on your genogram family tree.
+FamilyDAO uses blockchain to protect your personal data, basing security on your genogram family tree.
 
 FamilyDAO may help provide new opportunities for families learning how to resolve or overcome internal conflict, offering a method for family members to establish healthy boundaries while staying connected to continue cooperating on important family matters using blockchain as a trusted intermediary tool.
 
