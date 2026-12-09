@@ -1,12 +1,5 @@
 # Introduction
 
-<p align="center">
-  <code>"Good fences make good neighbors."</code>
-</p>
-<p align="center">
-<code>—Robert Frost (<a href="https://www.poetryfoundation.org/poems/44266/mending-wall">Mending Wall</a>, 1914)</code>
-</p>
-
 <p align="center">The FamilyDAO project is dedicated to:</p>
 
 <p align="center"><b><a href="https://www.smithsfh.com/memorials/timothy-lloyd/5741746/">Tim Lloyd</a></b></p>
