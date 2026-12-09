@@ -29,11 +29,16 @@ FamilyDAO uses blockchain to protect your personal data<!-- rather than financia
 
 FamilyDAO may help provide new opportunities for families learning how to resolve or overcome internal conflict, offering a method for family members to establish healthy boundaries while staying connected to continue cooperating on important family matters using blockchain as a trusted intermediary tool.
 
-As Robert Frost's neighbour said in the poem [Mending Wall](https://www.poetryfoundation.org/poems/44266/mending-wall) (1914),  "Good fences make good neighbors."
-
 <!-- FamilyDAO is a tool for building trust. -->
 
 # Core Functionality
+
+<p align="center">
+  <code>"Good fences make good neighbors."</code>
+</p>
+<p align="center">
+<code>—Robert Frost (<a href="https://www.poetryfoundation.org/poems/44266/mending-wall">Mending Wall</a>, 1914)</code>
+</p>
 
 <!--On your family blockchain-->
 On the blockchain secured just for you and your family, you can create a genogram family tree including relationships spanning any number of generations.<sup><a href="#orgchart">1</a></sup> Only you and family members you designate in your FamilyDAO can add or update records in your family tree to preserve, commemorate and share details related to births, deaths, graduations, marriages, divorces, anniversaries, graduations, driver licensing and other formal events.<sup><a href="#normalizing">2</a></sup> Family members may create wills without the need of a notary public. Smart contracts may help to ensure due process without the court system.
