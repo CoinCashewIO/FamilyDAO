@@ -1,5 +1,12 @@
 # Contributing to the FamilyDAO Venture
 
+<p align="center">
+  <code>"Good fences make good neighbors."</code>
+</p>
+<p align="center">
+<code>—Robert Frost (<a href="https://www.poetryfoundation.org/poems/44266/mending-wall">Mending Wall</a>, 1914)</code>
+</p>
+
 To join the collaborative [stigmergic](https://en.wikipedia.org/wiki/Stigmergy) (ad)venture, review and edit the following documents:
 
 - [Overview](https://docs.google.com/document/d/1Utl-NUyoZz4fvFj_nEtVOP9apIR3pZeJVZM0ZH4GMKg/edit?tab=t.0)
