@@ -31,6 +31,8 @@ FamilyDAO may help provide new opportunities for families learning how to resolv
 
 <!-- FamilyDAO is a tool for building trust. -->
 
+As Robert Frost's neighbour said in the poem [Mending Wall](https://www.poetryfoundation.org/poems/44266/mending-wall) (1914), "Good fences make good neighbors."
+
 # Core Functionality
 
 <!--On your family blockchain-->
