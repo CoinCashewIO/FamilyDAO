@@ -162,6 +162,10 @@ CTV News. (2026). Purge Unneeded Records, Experts Say. Retrieved December 17, 20
 
 Lent, J. (2026). *Ecocivilization: Making a World That Works For All*. Brooklyn: Melville House.
 
+NOĒMA. (2026). We May Be Entering A Second Axial Age. Retrieved July 9, 2026, from [https://www.noemamag.com/we-may-be-entering-a-second-axial-age/](https://www.noemamag.com/we-may-be-entering-a-second-axial-age/)
+
+Pageau, J. (2026). You’ll Stop Using ChatGPT After Listening to This. Retrieved December 7, 2026, from [https://www.youtube.com/watch?app=desktop&v=yZUuKzDQSsI](https://www.youtube.com/watch?app=desktop&v=yZUuKzDQSsI)
+
 Sanders, B. (2026). Bernie Declares a National Emergency on AI. Retrieved December 5, 2026, from [https://m.youtube.com/watch?v=XPXtmzaR1BA](https://m.youtube.com/watch?v=XPXtmzaR1BA)
 
 # Resources
@@ -197,10 +201,6 @@ MetaLeX. (2026). cyberSign. (2026). Retrieved November 9, 2026, from [https://do
 
 Multicultural Family Institute. (2023). Standard Symbols for Genograms. Retrieved July 7, 2026, from [https://multiculturalfamily.org/product/genogram-how-to-downloadable-pdf/](https://multiculturalfamily.org/product/genogram-how-to-downloadable-pdf/)
 
-NOĒMA. (2026). We May Be Entering A Second Axial Age. Retrieved July 9, 2026, from [https://www.noemamag.com/we-may-be-entering-a-second-axial-age/](https://www.noemamag.com/we-may-be-entering-a-second-axial-age/)
-
-Pageau, J. (2026). You’ll Stop Using ChatGPT After Listening to This. Retrieved December 7, 2026, from [https://www.youtube.com/watch?app=desktop&v=yZUuKzDQSsI](https://www.youtube.com/watch?app=desktop&v=yZUuKzDQSsI)
-
 <!-- RealFi. (2026). RealFi. Retrieved July 24, 2026, from [https://realfi.co/](https://realfi.co/) -->
 <!-- Consider using [RealFi.co](https://realfi.co/) for FamilyDAO, as a platform for dApps providing a bridge to access Cardano as well as EVM chains via the RealFi SDK. For details on the SDK, see GitHub (not yet available, as of July 24, 2026) -->
 
@@ -216,7 +216,6 @@ Seinfeld, J. (2024). Just Don't Lose Your Humor. Retrieved November 29, 2026, fr
 Storyworth. (2026). Help Them See Their Life in a Whole New Light. Retrieved August 10, 2026, from [https://welcome.storyworth.com/](https://welcome.storyworth.com/)
 
 Volla Mobile Devices. (2025). Volla Messages: Secure Messenger Alternative to Whatsapp and Telegram Launches in Public Beta. Retrieved November 21, 2026, from [https://volla.online/en/resources/documents/Volla-Messages---Press-Release-EN.pdf](https://volla.online/en/resources/documents/Volla-Messages---Press-Release-EN.pdf)
-
 
 World Bank Group. (2024). Financial Inclusion in Sub-Saharan Africa—Overview. Retrieved September 26, 2026, from [https://www.worldbank.org/en/publication/globalfindex/brief/financial-inclusion-in-sub-saharan-africa-overview](https://www.worldbank.org/en/publication/globalfindex/brief/financial-inclusion-in-sub-saharan-africa-overview)
 
