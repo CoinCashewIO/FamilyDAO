@@ -156,6 +156,8 @@ Research and development of FamilyDAO would benefit from contributions by the fo
 
 # Public Sentiment
 
+ABC News. (2026). Record $1 Billion Penalty for Google Over Classroom AI. Retrieved December 17, 2026, from [https://abcnews.com/video/138983825/](https://abcnews.com/video/138983825/)
+
 CNN Business. (2026). Meta Ordered To Pay $25 Billion in New Mexico Case Over Cambridge Analytica Scandal. Retrieved October 24, 2026, from [https://www.cnn.com/2026/10/21/tech/meta-25-billion-new-mexico-judgment](https://www.cnn.com/2026/10/21/tech/meta-25-billion-new-mexico-judgment)
 
 CTV News. (2026). Purge Unneeded Records, Experts Say. Retrieved December 17, 2026, from [https://m.youtube.com/watch?v=qO6Io6ueBCg](https://m.youtube.com/watch?v=qO6Io6ueBCg)
