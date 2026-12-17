@@ -154,6 +154,12 @@ Research and development of FamilyDAO would benefit from contributions by the fo
 
 <a name="friends"></a><sup>3</sup> Individuals may be designated as friends in multiple FamilyDAOs.
 
+# Public Sentiment
+
+CTV News. (2026). Purge Unneeded Records, Experts Say. Retrieved December 17, 2026, from [https://m.youtube.com/watch?v=qO6Io6ueBCg](https://m.youtube.com/watch?v=qO6Io6ueBCg)
+
+Sanders, B. (2026). Bernie Declares a National Emergency on AI. Retrieved December 5, 2026, from [https://m.youtube.com/watch?v=XPXtmzaR1BA](https://m.youtube.com/watch?v=XPXtmzaR1BA)
+
 # Resources
 
 Ancestry. (2026). Retrieved August 2, 2026, from [https://www.ancestry.com/](https://www.ancestry.com/)
@@ -201,8 +207,6 @@ Recipe Keeper. (2026). The Easiest Way To Organize Your Recipes. Retrieved Septe
 Remento. A Keepsake Book That Lets You Hear Their Voice Forever. Retrieved August 10, 2026, from [https://www.remento.co/](https://www.remento.co/)
 
 Royal Bank of Canada Wealth Management. (2026). When Should I Consider a Family Office? Retrieved July 7, 2026, from [https://www.rbcwealthmanagement.com/en-ca/insights/when-should-i-consider-a-family-office](https://www.rbcwealthmanagement.com/en-ca/insights/when-should-i-consider-a-family-office)
-
-Sanders, B. (2026). Bernie Declares a National Emergency on AI. Retrieved December 5, 2026, from [https://m.youtube.com/watch?v=XPXtmzaR1BA](https://m.youtube.com/watch?v=XPXtmzaR1BA)
 
 Seinfeld, J. (2024). Just Don't Lose Your Humor. Retrieved November 29, 2026, from [https://www.youtube.com/watch?v=76QV2SrSqgo](https://www.youtube.com/watch?v=76QV2SrSqgo)
 <!-- See 8:30 for comments on AI -->
