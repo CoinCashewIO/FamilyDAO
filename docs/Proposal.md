@@ -162,13 +162,15 @@ CNN Business. (2026). Meta Ordered To Pay $25 Billion in New Mexico Case Over Ca
 
 CTV News. (2026). Purge Unneeded Records, Experts Say. Retrieved December 17, 2026, from [https://m.youtube.com/watch?v=qO6Io6ueBCg](https://m.youtube.com/watch?v=qO6Io6ueBCg)
 
+Global News. (2026). Google To Let Schools Opt Out of AI Mode in FTC Settlement, Pay US$1B. Retrieved December 17, 2026, from [https://globalnews.ca/news/12194957/google-schools-opt-out-ai-mode-ftc-settlement/](https://globalnews.ca/news/12194957/google-schools-opt-out-ai-mode-ftc-settlement/)
+
 Lent, J. (2026). *Ecocivilization: Making a World That Works For All*. Brooklyn: Melville House.
 
 NOĒMA. (2026). We May Be Entering A Second Axial Age. Retrieved July 9, 2026, from [https://www.noemamag.com/we-may-be-entering-a-second-axial-age/](https://www.noemamag.com/we-may-be-entering-a-second-axial-age/)
 
 Pageau, J. (2026). You’ll Stop Using ChatGPT After Listening to This. Retrieved December 7, 2026, from [https://www.youtube.com/watch?app=desktop&v=yZUuKzDQSsI](https://www.youtube.com/watch?app=desktop&v=yZUuKzDQSsI)
 
-Reuters. (2026). Google To Pay $1 Billion, Let Schools Opt Out of AI Mode in FTC Settlement. Retrieved December 17, 2026, from [https://www.reuters.com/business/google-pay-1-billion-let-schools-opt-out-ai-mode-ftc-settlement-2026-12-16/](https://www.reuters.com/business/google-pay-1-billion-let-schools-opt-out-ai-mode-ftc-settlement-2026-12-16/)
+<!-- Reuters. (2026). Google To Pay $1 Billion, Let Schools Opt Out of AI Mode in FTC Settlement. Retrieved December 17, 2026, from [https://www.reuters.com/business/google-pay-1-billion-let-schools-opt-out-ai-mode-ftc-settlement-2026-12-16/](https://www.reuters.com/business/google-pay-1-billion-let-schools-opt-out-ai-mode-ftc-settlement-2026-12-16/) -->
 
 Sanders, B. (2026). Bernie Declares a National Emergency on AI. Retrieved December 5, 2026, from [https://m.youtube.com/watch?v=XPXtmzaR1BA](https://m.youtube.com/watch?v=XPXtmzaR1BA)
 
