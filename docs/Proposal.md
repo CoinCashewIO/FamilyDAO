@@ -156,6 +156,8 @@ Research and development of FamilyDAO would benefit from contributions by the fo
 
 # Public Sentiment
 
+CNN Business. (2026). Meta Ordered To Pay $25 Billion in New Mexico Case Over Cambridge Analytica Scandal. Retrieved October 24, 2026, from [https://www.cnn.com/2026/10/21/tech/meta-25-billion-new-mexico-judgment](https://www.cnn.com/2026/10/21/tech/meta-25-billion-new-mexico-judgment)
+
 CTV News. (2026). Purge Unneeded Records, Experts Say. Retrieved December 17, 2026, from [https://m.youtube.com/watch?v=qO6Io6ueBCg](https://m.youtube.com/watch?v=qO6Io6ueBCg)
 
 Sanders, B. (2026). Bernie Declares a National Emergency on AI. Retrieved December 5, 2026, from [https://m.youtube.com/watch?v=XPXtmzaR1BA](https://m.youtube.com/watch?v=XPXtmzaR1BA)
