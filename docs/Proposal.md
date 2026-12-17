@@ -160,6 +160,8 @@ CNN Business. (2026). Meta Ordered To Pay $25 Billion in New Mexico Case Over Ca
 
 CTV News. (2026). Purge Unneeded Records, Experts Say. Retrieved December 17, 2026, from [https://m.youtube.com/watch?v=qO6Io6ueBCg](https://m.youtube.com/watch?v=qO6Io6ueBCg)
 
+Lent, J. (2026). *Ecocivilization: Making a World That Works For All*. Brooklyn: Melville House.
+
 Sanders, B. (2026). Bernie Declares a National Emergency on AI. Retrieved December 5, 2026, from [https://m.youtube.com/watch?v=XPXtmzaR1BA](https://m.youtube.com/watch?v=XPXtmzaR1BA)
 
 # Resources
@@ -188,8 +190,6 @@ Holochain. (2018). An End-to-end Open Source P2P App Framework. Retrieved Novemb
 Holochain Apps. (2025). volla-messages. Retrieved November 21, 2026, from [https://github.com/holochain-apps/volla-messages](https://github.com/holochain-apps/volla-messages)
 
 Investopedia. (2026). Organizational Chart: Types, Meaning, and How It Works. Retrieved September 28, 2026, from [https://www.investopedia.com/terms/o/organizational-chart.asp](https://www.investopedia.com/terms/o/organizational-chart.asp)
-
-Lent, J. (2026). *Ecocivilization: Making a World That Works For All*. Brooklyn: Melville House.
 
 Memorygram. (2026). On a Mission To Preserve Precious Memories and Legacy. Retrieved August 10, 2026, from [https://memoirs.memorygram.com/](https://memoirs.memorygram.com/)
 
