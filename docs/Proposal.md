@@ -154,7 +154,7 @@ Research and development of FamilyDAO would benefit from contributions by the fo
 
 <a name="friends"></a><sup>3</sup> Individuals may be designated as friends in multiple FamilyDAOs.
 
-# Public Sentiment
+# Public Sentiment and Need
 
 <!-- ABC News. (2026). Record $1 Billion Penalty for Google Over Classroom AI. Retrieved December 17, 2026, from [https://abcnews.com/video/138983825/](https://abcnews.com/video/138983825/) -->
 
