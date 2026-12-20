@@ -162,6 +162,8 @@ CNN Business. (2026). Meta Ordered To Pay $25 Billion in New Mexico Case Over Ca
 
 CTV News. (2026). Purge Unneeded Records, Experts Say. Retrieved December 17, 2026, from [https://m.youtube.com/watch?v=qO6Io6ueBCg](https://m.youtube.com/watch?v=qO6Io6ueBCg)
 
+Global News. (2026). Approximately 350K People Impacted by Cyberattack on Alberta Government. Retrieved December 20, 2026, from [https://globalnews.ca/news/12199783/alberta-government-cyberattack-impacts-350k/](https://globalnews.ca/news/12199783/alberta-government-cyberattack-impacts-350k/)
+
 Global News. (2026). Google To Let Schools Opt Out of AI Mode in FTC Settlement, Pay US$1B. Retrieved December 17, 2026, from [https://globalnews.ca/news/12194957/google-schools-opt-out-ai-mode-ftc-settlement/](https://globalnews.ca/news/12194957/google-schools-opt-out-ai-mode-ftc-settlement/)
 
 Lent, J. (2026). *Ecocivilization: Making a World That Works For All*. Brooklyn: Melville House.
