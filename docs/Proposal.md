@@ -6,7 +6,9 @@
 
 <!-- In the poem [Mending Wall](https://www.poetryfoundation.org/poems/44266/mending-wall), written in 1914, Robert Frost's neighbour emphasizes, "Good fences make good neighbors." -->
 
-Relevant to **AI and Cognition**, embedding artificial intelligence (AI) tools raises vital questions about how judgment, critical thinking and intellectual independence may change. Large Language Models (LLMs) interpolate, and cannot extrapolate. Interpolation is about calculating probabilities, while extrapolation is about envisioning possibilities. As human beings, we think in terms of probabilities when we are afraid. Fear is contagious.
+Relevant to **AI and Cognition**, embedding artificial intelligence (AI) tools raises vital questions about how judgment, critical thinking and intellectual independence may change.
+
+Large Language Models (LLMs) interpolate, and cannot extrapolate. Interpolation is about calculating probabilities, while extrapolation is about envisioning possibilities. As human beings, we think in terms of probabilities when we are afraid. Fear is contagious.
 <!-- This Pile of Sticks Reveals a Strange Truth About AI https://m.youtube.com/watch?v=1bzWdlIgvh8 -->
 
 A systematic process of instilling a set of beliefs, attitudes or ideologies into people while supressing critical thinking and independent inquiry is indoctrination. Critical and independent thinking usually are suppressed through a mix of social pressure, cognitive shortcuts, information bottlenecks and over-automation.
