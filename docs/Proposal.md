@@ -6,8 +6,12 @@
 
 <!-- In the poem [Mending Wall](https://www.poetryfoundation.org/poems/44266/mending-wall), written in 1914, Robert Frost's neighbour emphasizes, "Good fences make good neighbors." -->
 
-Relevant to **AI and Cognition**, embedding artificial intelligence (AI) tools raises vital questions about how judgment, critical thinking and intellectual independence may change. Large Language Models (LLMs) interpolate, and cannot extrapolate. Interpolation is about calculating probabilities, while extrapolation is about envisioning possibilities. As human beings, we think in terms of probabilities when we are afraid. Fear is contagious. LLMs need training on curated datasets, and users need education on how LLMs work.
+Relevant to **AI and Cognition**, embedding artificial intelligence (AI) tools raises vital questions about how judgment, critical thinking and intellectual independence may change. Large Language Models (LLMs) interpolate, and cannot extrapolate. Interpolation is about calculating probabilities, while extrapolation is about envisioning possibilities. As human beings, we think in terms of probabilities when we are afraid. Fear is contagious.
 <!-- This Pile of Sticks Reveals a Strange Truth About AI https://m.youtube.com/watch?v=1bzWdlIgvh8 -->
+
+A systematic process of instilling a set of beliefs, attitudes or ideologies into people while supressing critical thinking and independent inquiry is indoctrination. Critical and independent thinking usually are suppressed through a mix of social pressure, cognitive shortcuts, information bottlenecks and over-automation.
+
+LLMs need training on curated datasets, and users need education on how LLMs work.
 
 Creating online spaces supporting meaningful and healthy social interaction and engagement between people for exercising judgement, critical thinking and intellectual independence becomes more important and more valuable to individuals, groups and society.
 
