@@ -13,9 +13,9 @@ Large Language Models (LLMs) interpolate, and cannot extrapolate. Interpolation 
 
 A systematic process of instilling a set of beliefs, attitudes or ideologies into people while supressing critical thinking and independent inquiry is indoctrination. Critical and independent thinking usually are suppressed through a mix of social pressure, cognitive shortcuts, information bottlenecks and over-automation.
 
-LLMs need training on curated datasets, and users need education on how LLMs work.
-
 Creating online spaces supporting meaningful and healthy social interaction and engagement between people for exercising judgement, critical thinking and intellectual independence becomes more important and more valuable to individuals, groups and society.
+
+LLMs need training on curated datasets, and users need education on how LLMs work.
 
 The Web3 industry seeks mass adoption for blockchain technologies. However, currently major cryptocurrency projects tend to reflect zero-sum thinking focussing largely on win-lose scenarios. <!-- Blockchain development efforts tend to focus on adoption of private blockchain technologies by centralized institutions and authorities leveraging improved time to finality and system availability primarily motivated to continue increasing market share and profits. -->As a consequence, the unique benefits that public blockchain technologies offer to the commons and society as a whole in terms of incentivizing collaborative, trust-building decentralization are not realized or recognized. A successful decentralized blockchain becomes worthless when a single actor controls more than 50 percent of the network. Successful mass adoption requires opportunities for education and practice within the general public over the longer term using blockchain-based technologies successfully in order to improve the individual and community benefits of socializing peacefully through cooperation, collaboration and compromise.
 
