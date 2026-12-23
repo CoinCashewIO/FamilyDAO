@@ -48,7 +48,7 @@ Families may vote privately to make decisions on important family matters—incl
 
 FamilyDAO stores immutable data—related to births, deaths and votes, for example—on blockchain.
 
-Core functionality also includes an Application Programming Interface (API) to support third-party development.
+Core functionality also includes an Application Programming Interface (API) to support third-party development.<sup><a href="#voting">3</a></sup>
 
 # Additional Features
 
@@ -75,7 +75,7 @@ In a FamilyDAO implementation, families may store immutable data on blockchain u
 
 # Managing Data
 
-All data in a FamilyDAO—mutable and immutable—are encrypted. Accessing a FamilyDAO or submitting transactions requires a valid digital ID having appropriate permissions. Living individuals included in the genogram for a FamilyDAO, as well as designated friends and trusted or professional associates, receive a unique digital ID granting permissions in the FamilyDAO. Designated friends receive a digital ID permitting receipt of broadcast news as well as participation in text, audio and video chat functionality for the FamilyDAO.<sup><a href="#friends">3</a></sup> At the discretion of parents, the digital ID for children may facilitate read-only access to the family genogram, in addition to some or all of the permissions designated to friends.
+All data in a FamilyDAO—mutable and immutable—are encrypted. Accessing a FamilyDAO or submitting transactions requires a valid digital ID having appropriate permissions. Living individuals included in the genogram for a FamilyDAO, as well as designated friends and trusted or professional associates, receive a unique digital ID granting permissions in the FamilyDAO. Designated friends receive a digital ID permitting receipt of broadcast news as well as participation in text, audio and video chat functionality for the FamilyDAO.<sup><a href="#friends">4</a></sup> At the discretion of parents, the digital ID for children may facilitate read-only access to the family genogram, in addition to some or all of the permissions designated to friends.
 
 In a private blockchain implementation, permissions may include the ability to synchronize one local copy of the FamilyDAO blockchain and related data stored off chain to a personal computer or mobile device. Individuals granted permissions to synchronize a local copy of a FamilyDAO may set the local instance to operate offline. When offline, authentication is required for every action accessing the local blockchain instance. Nodes that disconnect from the network automatically synchronize when reconnected. Individuals having permissions to synchronize an instance of a FamilyDAO blockchain may securely delete their local instance of the blockchain.
 
@@ -158,7 +158,9 @@ Research and development of FamilyDAO would benefit from contributions by the fo
 
 <a name="normalizing"></a><sup>2</sup> When individuals appear in multiple FamilyDAO genograms, you may choose whether to link or duplicate data.
 
-<a name="friends"></a><sup>3</sup> Individuals may be designated as friends in multiple FamilyDAOs.
+<a name="voting"></a><sup>3</sup> For example, an extension may implement voting in government elections.
+
+<a name="friends"></a><sup>4</sup> Individuals may be designated as friends in multiple FamilyDAOs.
 
 # Public Sentiment and Need
 
