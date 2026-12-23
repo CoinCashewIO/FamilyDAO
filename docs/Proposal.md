@@ -185,6 +185,8 @@ Sanders, B. (2026). Bernie Declares a National Emergency on AI. Retrieved Decemb
 Seinfeld, J. (2024). Just Don't Lose Your Humor. Retrieved November 29, 2026, from [https://www.youtube.com/watch?v=76QV2SrSqgo](https://www.youtube.com/watch?v=76QV2SrSqgo)
 <!-- See 8:30 for comments on AI -->
 
+TED. (2026). Ethereum’s Cofounder on the Future of Crypto and AI. Retrieved December 23, 2026, from [https://m.youtube.com/watch?v=2zplQdnphJE](https://m.youtube.com/watch?v=2zplQdnphJE)
+
 # Resources
 
 Ancestry. (2026). Retrieved August 2, 2026, from [https://www.ancestry.com/](https://www.ancestry.com/)
