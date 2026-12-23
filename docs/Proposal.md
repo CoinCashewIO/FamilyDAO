@@ -180,6 +180,8 @@ Pageau, J. (2026). You’ll Stop Using ChatGPT After Listening to This. Retrieve
 
 <!-- Reuters. (2026). Google To Pay $1 Billion, Let Schools Opt Out of AI Mode in FTC Settlement. Retrieved December 17, 2026, from [https://www.reuters.com/business/google-pay-1-billion-let-schools-opt-out-ai-mode-ftc-settlement-2026-12-16/](https://www.reuters.com/business/google-pay-1-billion-let-schools-opt-out-ai-mode-ftc-settlement-2026-12-16/) -->
 
+Rossmann, L. (2026). Canada Bill C-22 Passes, No Warrant Needed. Retrieved December 22, 2026, from [https://m.youtube.com/watch?v=h_tjW7RtDMg](https://m.youtube.com/watch?v=h_tjW7RtDMg)
+
 Sanders, B. (2026). Bernie Declares a National Emergency on AI. Retrieved December 5, 2026, from [https://m.youtube.com/watch?v=XPXtmzaR1BA](https://m.youtube.com/watch?v=XPXtmzaR1BA)
 
 Seinfeld, J. (2024). Just Don't Lose Your Humor. Retrieved November 29, 2026, from [https://www.youtube.com/watch?v=76QV2SrSqgo](https://www.youtube.com/watch?v=76QV2SrSqgo)
